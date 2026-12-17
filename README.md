@@ -1,8 +1,8 @@
 # 👋 안녕하세요, 김경욱입니다
 
-숭실대학교 컴퓨터학부에 재학 중이며 **금융 IT 백엔드 개발자**를 목표로 Java와 Spring Boot를 공부합니다.
+**금융 IT 백엔드 개발자**를 꿈꾸는 숭실대학교 컴퓨터학부 학생입니다. Java와 Spring Boot로 백엔드를 개발합니다.
 
-대표 프로젝트 [**PayFlow**](https://github.com/GyeungUk/PayFlow)에서는 장학금 1,000건을 지급하는 도중 지급 서버가 멈추는 상황을 모의 환경에서 재현하고, 중복 입금 없이 지급을 마치는 방법을 검증했습니다.
+대표 프로젝트 [**PayFlow**](https://github.com/GyeungUk/PayFlow)에서는 장학금 지급 도중 서버가 멈추는 상황을 재현했습니다. 재시작 후 학교와 모의 은행의 기록을 대조해 학생 1,000명에게 장학금이 한 번씩만 입금됐는지 확인했습니다.
 
 [기술 블로그](https://velog.io/@ruddnr/posts) · [금융 IT 릴스](https://www.instagram.com/yaruu0_0/)
 
@@ -22,7 +22,7 @@
 
 ### 🏦 [PayFlow](https://github.com/GyeungUk/PayFlow) · 장학금 대량 지급과 장애 복구
 
-학교와 모의 은행이 각자 보관한 거래를 지급 ID로 대조합니다. 중복 요청은 같은 ID로 식별하고, 동시 송금 시에는 [계좌 ID 순서로 행을 잠가](https://github.com/GyeungUk/PayFlow/blob/main/src/main/java/com/payflow/bank/JdbcBank.java) 잔액을 갱신합니다.
+송금 전에 지급 ID와 요청 내용을 저장해 중복 요청을 식별합니다. 여러 송금이 동시에 들어오면 [계좌 ID 순서로 행을 잠가](https://github.com/GyeungUk/PayFlow/blob/main/src/main/java/com/payflow/bank/JdbcBank.java) 잔액을 갱신합니다.
 
 | 실험 | 확인한 결과 |
 | --- | --- |
@@ -48,7 +48,7 @@ UMC 10기 팀 프로젝트에서 OAuth 로그인, Redis 세션, 온보딩부터 
 
 ### [YouFare](https://github.com/GyeungUk/youfare) · 청년 복지 정보 플랫폼
 
-복지 정보 스크랩 시 포인트가 누락되지 않도록 사용자 행에 비관적 락을 적용했습니다. [동시성 테스트](https://github.com/GyeungUk/youfare/blob/main/src/test/java/com/youfare/domain/scrap/ScrapConcurrencyTest.java)에서 동시 요청 5건에 총 10포인트가 적립되는지 검증합니다. 정부 공공 API와 사용자 프로필을 활용한 AI 챗봇도 구현했습니다.
+복지 정보 스크랩 시 포인트가 누락되지 않도록 사용자 행에 비관적 락을 적용했습니다. [테스트](https://github.com/GyeungUk/youfare/blob/main/src/test/java/com/youfare/domain/scrap/ScrapConcurrencyTest.java)에서는 5건을 동시에 스크랩하면 총 10포인트가 적립되는지 확인합니다. 정부 공공 API와 사용자 프로필을 활용한 AI 챗봇도 구현했습니다.
 
 `Spring Boot` · `PostgreSQL` · `Supabase` · `React`
 
