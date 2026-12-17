@@ -14,6 +14,7 @@
 ## 🤝 Activities
 
 - **코리아 핀테크 위크 청년 온라인 서포터즈 1기** (2026.09 ~ 2026.12)
+- **SK AX Pre-SKALA 온라인 AI 부트캠프 수료** (2026.10 ~ 2026.11)
 
 
 ## 📜 Certifications
@@ -44,6 +45,11 @@
 > 장애아동과 보호자를 위한 복지·의료·교육 정보 통합 플랫폼 (UMC 10th 팀 프로젝트)
 - **담당**: AUTH 도메인 전체(초기 인증 설계, OAuth 콜백, Redis 기반 세션, 온보딩, 회원 프로필/탈퇴 생명주기) + 배포·인프라(배포 파이프라인 구축, 헬스체크, S3 설정 검증, 핫픽스 절차) + Flyway 마이그레이션 관리
 - **Tech**: Java, Spring Boot, Spring Security, OAuth 2.0, JWT, MySQL, Redis, AWS, Docker, GitHub Actions
+
+### 🦋 [NAVI](https://github.com/GyeungUk/pre-skala-2026-navi)
+> 일상 대화에서 약속을 감지해 일정 등록을 제안하고, 사용자가 승인하면 실행하는 AI 비서 (SK AX Pre-SKALA AI 해커톤 2026 팀 프로젝트)
+- **담당**: 계정 API 개발, Google·Slack OAuth 연동, AI 에이전트용 MCP 도구 구현(Google 캘린더 일정 조회, Gmail 검색, Slack 채널 메시지 조회)
+- **Tech**: Python, FastAPI, OAuth 2.0, MCP, Docker, Kubernetes, GitHub Actions
 
 ### 🧑‍🎓 [YouFare (청년복지)](https://github.com/GyeungUk/youfare)
 > 청년 복지 정보 플랫폼
