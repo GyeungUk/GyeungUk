@@ -17,6 +17,14 @@
 - **SK AX Pre-SKALA 온라인 AI 부트캠프 수료** (2026.10 ~ 2026.11)
 
 
+## 🎬 금융 IT 이야기
+
+은행 앱과 창구에서 생기는 궁금증을 백엔드 개발자의 관점에서 [인스타그램 릴스](https://www.instagram.com/yaruu0_0/)로 풀어냅니다.
+
+- **대표 영상** · [송금 중 연결이 끊기면 앱이 알아서 다시 보내도 될까? (130편)](https://www.instagram.com/yaruu0_0/reel/DhCWkuvThC-/)
+- **관련 코드** · [LIFT 결제 승인 코드](https://github.com/LIFE-SFHIFT/LIFT/blob/d623d711a9af13680154120a98e6fb4032cc9d95/src/main/java/com/lift/domain/lifetransition/service/LifeReportService.java#L90-L110) — 이미 결제된 리포트라면 승인 요청을 다시 보내지 않고 기존 결과를 반환합니다.
+
+
 ## 📜 Certifications
 - **ADSP** (2025.02)
 - **SQLD** (2025.06)
